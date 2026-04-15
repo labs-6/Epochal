@@ -4,6 +4,8 @@ Epochal is an AI video and image creation workspace for text-to-video, image-to-
 
 [Visit Epochal](https://epochal.app)
 
+Latest article: [Best AI Video Generators in 2026: A Practical Workflow-Based Comparison](https://medium.com/@ivanvolt815/best-ai-video-generators-in-2026-a-practical-workflow-based-comparison-9d4040bfa2b9)
+
 ## What Is Epochal?
 
 Epochal helps creators, teams, marketers, and product builders turn prompts, reference images, and saved creative outputs into usable AI-generated visuals.
